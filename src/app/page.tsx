@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
@@ -15,9 +15,9 @@ import FaqDouble from "@/components/sections/faq/FaqDouble";
 import BlogCardOne from "@/components/sections/blog/BlogCardOne";
 import ContactSplit from "@/components/sections/contact/ContactSplit";
 import FooterLogoEmphasis from "@/components/sections/footer/FooterLogoEmphasis";
-import { Award, BookOpen, Heart, HelpCircle, Home, Mail, Package, Palette, Settings, Sparkles, Star, TrendingUp, Users } from "lucide-react";
+import { Award, BookOpen, Heart, HelpCircle, Mail, Package, Palette, Settings, Sparkles, Star, TrendingUp, Users } from "lucide-react";
 
-export default function Home() {
+export default function HomePage() {
   return (
     <ThemeProvider
       defaultButtonVariant="hover-bubble"
@@ -73,8 +73,8 @@ export default function Home() {
           title="Every piece tells a story of dedication, craftsmanship, and the timeless art of pottery. Our artisans pour their hearts into creating functional art that brings warmth to your daily rituals."
           features={[
             {"icon": Palette, "title": "Artisan Crafted", "description": "Each piece is individually shaped and glazed by skilled artisans using traditional pottery techniques passed down through generations."},
-            {"icon": "Leaf", "title": "Natural Materials", "description": "We source only the finest natural clay and ceramic materials, ensuring each piece is eco-friendly and sustainable."},
-            {"icon": "Flame", "title": "Kiln Fired", "description": "Every item is carefully fired in our kilns at precise temperatures to create durable, long-lasting pottery that stands the test of time."},
+            {"icon": Package, "title": "Natural Materials", "description": "We source only the finest natural clay and ceramic materials, ensuring each piece is eco-friendly and sustainable."},
+            {"icon": Star, "title": "Kiln Fired", "description": "Every item is carefully fired in our kilns at precise temperatures to create durable, long-lasting pottery that stands the test of time."},
             {"icon": Heart, "title": "Made with Love", "description": "Our passion for pottery shines through in every curve, glaze, and finish, creating pieces that bring joy to your everyday moments."}
           ]}
         />
@@ -127,7 +127,7 @@ export default function Home() {
           animationType="slide-up"
           plans={[
             {"id": "starter", "badge": "Perfect Start", "badgeIcon": Sparkles, "price": "$75", "subtitle": "Ideal for pottery enthusiasts beginning their collection", "features": ["2 handcrafted mugs", "1 small bowl", "Gift packaging included", "Care instructions guide"]},
-            {"id": "home", "badge": "Most Popular", "badgeIcon": Home, "price": "$150", "subtitle": "Complete set for daily use and entertaining guests", "features": ["4 ceramic mugs", "2 serving bowls", "4 dessert plates", "Custom glaze options", "Free shipping"]}
+            {"id": "home", "badge": "Most Popular", "badgeIcon": Star, "price": "$150", "subtitle": "Complete set for daily use and entertaining guests", "features": ["4 ceramic mugs", "2 serving bowls", "4 dessert plates", "Custom glaze options", "Free shipping"]}
           ]}
         />
       </div>
@@ -160,8 +160,8 @@ export default function Home() {
           animationType="slide-up"
           gridVariant="two-columns-alternating-heights"
           members={[
-            {"id": "1", "name": "Maria Rodriguez", "role": "Master Potter", "description": "With over 15 years of experience, Maria specializes in traditional pottery techniques and oversees our quality standards.", "imageSrc": "/placeholders/placeholder1.webp", "imageAlt": "Maria Rodriguez, Master Potter", "socialLinks": [{"icon": "Instagram", "url": "https://instagram.com/maria_pottery"}]},
-            {"id": "2", "name": "James Chen", "role": "Glaze Specialist", "description": "James brings innovation to our glazing process, creating unique color combinations and finishes that make each piece special.", "imageSrc": "/placeholders/placeholder1.webp", "imageAlt": "James Chen, Glaze Specialist", "socialLinks": [{"icon": "Linkedin", "url": "https://linkedin.com/in/jameschen"}]}
+            {"id": "1", "name": "Maria Rodriguez", "role": "Master Potter", "description": "With over 15 years of experience, Maria specializes in traditional pottery techniques and oversees our quality standards.", "imageSrc": "/placeholders/placeholder1.webp", "imageAlt": "Maria Rodriguez, Master Potter"},
+            {"id": "2", "name": "James Chen", "role": "Glaze Specialist", "description": "James brings innovation to our glazing process, creating unique color combinations and finishes that make each piece special.", "imageSrc": "/placeholders/placeholder1.webp", "imageAlt": "James Chen, Glaze Specialist"}
           ]}
         />
       </div>
